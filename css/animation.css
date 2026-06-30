@@ -1,0 +1,67 @@
+/* ===================== ANIMATION LAYER ===================== */
+
+@keyframes fadeUp{
+  from{ opacity:0; transform:translateY(18px); }
+  to{ opacity:1; transform:translateY(0); }
+}
+
+@keyframes spinSlow{
+  from{ transform:rotate(0deg); }
+  to{ transform:rotate(360deg); }
+}
+.orbit-card .ring.r1{ animation:spinSlow 40s linear infinite; }
+.orbit-card .ring.r2{ animation:spinSlow 28s linear infinite reverse; }
+
+/* stagger children inside reveal-stagger groups */
+.reveal-stagger.in > *:nth-child(1){ transition-delay:.02s; }
+.reveal-stagger.in > *:nth-child(2){ transition-delay:.09s; }
+.reveal-stagger.in > *:nth-child(3){ transition-delay:.16s; }
+.reveal-stagger.in > *:nth-child(4){ transition-delay:.23s; }
+.reveal-stagger.in > *:nth-child(5){ transition-delay:.30s; }
+.reveal-stagger.in > *:nth-child(6){ transition-delay:.37s; }
+.reveal-stagger.in > *:nth-child(7){ transition-delay:.44s; }
+.reveal-stagger.in > *:nth-child(8){ transition-delay:.51s; }
+
+/* hero headline char/line reveal, driven by JS adding .in */
+.hero-title .line span{
+  transform:translateY(110%);
+  transition:transform .9s var(--ease);
+}
+.hero-title.in .line span{ transform:translateY(0); }
+.hero-title .line:nth-child(1) span{ transition-delay:.1s; }
+.hero-title .line:nth-child(2) span{ transition-delay:.22s; }
+.hero-title .line:nth-child(3) span{ transition-delay:.34s; }
+
+/* magnetic buttons (transform set inline via JS, transition here) */
+.magnetic{ transition:transform .25s var(--ease); }
+
+/* ripple */
+.ripple{
+  position:absolute; border-radius:50%; pointer-events:none;
+  background:rgba(255,255,255,.35);
+  transform:scale(0); animation:rippleAnim .65s ease-out;
+}
+@keyframes rippleAnim{
+  to{ transform:scale(3.2); opacity:0; }
+}
+.btn, .filter-btn, .social-pill, .pc-icon-link, .skill-card{ position:relative; overflow:hidden; }
+
+/* counter pop */
+.count-pop{ animation:countPop .4s var(--ease); }
+@keyframes countPop{ from{ transform:scale(.85); opacity:.4;} to{ transform:scale(1); opacity:1;} }
+
+/* image reveal mask */
+.img-reveal{ position:relative; overflow:hidden; }
+.img-reveal::after{
+  content:''; position:absolute; inset:0; background:var(--bg-soft);
+  transform-origin:left; transform:scaleX(1);
+  transition:transform .9s var(--ease);
+}
+.img-reveal.in::after{ transform:scaleX(0); }
+
+/* loader logo pulse */
+.pre-logo{ animation:pulseGlow 1.8s ease-in-out infinite; }
+@keyframes pulseGlow{
+  0%,100%{ filter:drop-shadow(0 0 0px rgba(139,92,246,0)); }
+  50%{ filter:drop-shadow(0 0 14px rgba(139,92,246,.55)); }
+}

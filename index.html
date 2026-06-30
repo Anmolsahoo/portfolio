@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Orbital — Aarav Mehta | Senior Graphic Designer Portfolio</title>
+<meta name="description" content="Aarav Mehta is a senior graphic designer crafting premium brand identities, digital experiences, and motion-led visuals.">
+<meta name="keywords" content="portfolio, graphic designer, brand identity, UI/UX, motion design, illustrator, photoshop, figma">
+<meta name="author" content="Aarav Mehta">
+<link rel="canonical" href="https://orbital-portfolio.example.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Orbital — Aarav Mehta | Senior Graphic Designer">
+<meta property="og:description" content="Premium 3D designer portfolio — branding, UI/UX, packaging, and motion work.">
+<meta property="og:image" content="images/backgrounds/og-cover.webp">
+<meta property="og:url" content="https://orbital-portfolio.example.com/">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Orbital — Aarav Mehta Portfolio">
+<meta name="twitter:description" content="Premium 3D designer portfolio built with HTML, CSS &amp; vanilla JS.">
+<meta name="twitter:image" content="images/backgrounds/og-cover.webp">
+
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="images/logo/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animation.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aarav Mehta",
+  "jobTitle": "Senior Graphic Designer",
+  "url": "https://orbital-portfolio.example.com/",
+  "sameAs": [
+    "https://www.behance.net/",
+    "https://www.linkedin.com/"
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader" aria-hidden="true">
+  <div class="pre-logo">PORTFOLIO<span style="color:#06b6d4">.</span></div>
+  <div class="pre-bar"><div class="pre-bar-fill"></div></div>
+  <div class="pre-percent">0%</div>
+</div>
+
+<div class="scroll-progress"></div>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo">PORTFO<span>LIO</span></a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="services.html">Services</a>
+      <a href="resume.html">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
+      </button>
+      <button class="nav-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <canvas id="particles-canvas" aria-hidden="true"></canvas>
+    <div class="hero-bg-glow" aria-hidden="true"></div>
+    <div class="hero-grid" aria-hidden="true"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Senior Graphic Designer | Brand Identity Designer | UI/UX Designer | Motion Designer</p>
+        <h1 class="hero-title">
+          <span class="line"><span>Shaping brands and</span></span>
+          <span class="line"><span>stories through</span></span>
+          <span class="line"><span class="grad-text">bold visual systems.</span></span>
+        </h1>
+        <p class="hero-role" data-typing='["Brand Identity","Visual Storytelling","UI/UX Concepts","Motion Design"]'></p>
+        <p class="hero-desc">I'm Aarav Mehta — I create distinctive identities, immersive digital experiences, and motion-led visuals for founders, fashion labels, and ambitious brands.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary magnetic">Hire Me</a>
+          <a href="assets/Aarav-Mehta-Resume.pdf" class="btn btn-ghost magnetic" download>Download Portfolio</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://www.behance.net/" class="social-pill" aria-label="Behance" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M8 7.5h3.2c1.2 0 2 .2 2.6.7.5.4.8 1 .8 1.8 0 .8-.3 1.4-.9 1.8.8.3 1.3 1 1.3 2 0 1.2-.5 2-1.4 2.6-.8.5-1.9.8-3.4.8H8zM8 7.5v9M15.5 11.5H20M15.5 14.5H20"/></svg></a>
+          <a href="https://dribbble.com/" class="social-pill" aria-label="Dribbble" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="7"/><path d="M9 8c1.7 2 2.8 3.5 3.3 5.2M14.8 6.8c-1.5 1.1-3.5 3.2-4.8 6.6M6.9 13.5c2.8-.2 5.1-.6 7.7-1.7"/></svg></a>
+          <a href="https://www.instagram.com/" class="social-pill" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="https://www.linkedin.com/" class="social-pill" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M6.5 9v9M6.5 6v.01M11 18v-5.5c0-1.7 1-3 2.8-3 1.7 0 2.7 1.1 2.7 3.2V18"/></svg></a>
+          <a href="https://www.pinterest.com/" class="social-pill" aria-label="Pinterest" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 4c-4 0-7 2.9-7 6.8 0 2.4 1.4 4.3 3.5 5.2-.1-.6-.2-1.5.1-2.2l1-4.2s-.2-.5-.2-1.2c0-1.1.7-2 1.6-2 1 0 1.3.7 1.3 1.6 0 .9-.6 2.3-.9 3.5-.3 1.1.6 2 1.8 2 2.2 0 3.8-2.3 3.8-5.6 0-2.9-2.1-4.9-5-4.9-3.4 0-5.4 2.6-5.4 5.3 0 1 .4 2.1.9 2.7.1.1.1.2.1.3l-.3 1.2c0 .2-.2.3-.4.2-1.6-.7-2.4-2.8-2.4-4.5 0-3.7 2.7-7.1 7.8-7.1 4.1 0 7.3 2.9 7.3 6.8 0 4.1-2.6 7.3-6.2 7.3-1.2 0-2.4-.6-2.8-1.3l-.8 3c-.3 1.2-1.1 2.6-1.6 3.5"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit-card">
+          <div class="ring r1"></div>
+          <div class="ring r2"></div>
+          <img class="profile-img" src="https://images.unsplash.com/photo-1603415526960-f7e0328c63b1?w=600&q=80&fm=webp" alt="Aarav Mehta, senior graphic designer" loading="eager">
+          <div class="float-chip chip-a"><span class="dot"></span>Available for work</div>
+          <div class="float-chip chip-b"><span class="dot" style="background:#8b5cf6"></span>8+ yrs experience</div>
+          <div class="float-chip chip-c"><span class="dot" style="background:#3b82f6"></span>120+ launches</div>
+        </div>
+      </div>
+    </div>
+
+    <a href="#about" class="scroll-indicator"><span>Scroll</span><span class="stick"></span></a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="bg-noise">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">About Me</p>
+        <h2>Eight years turning ideas into iconic, conversion-ready visuals.</h2>
+      </div>
+      <div class="about-grid">
+        <div class="reveal">
+          <div class="about-visual img-reveal">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=700&q=80&fm=webp" alt="Aarav Mehta crafting brand visuals" loading="lazy">
+          </div>
+          <div class="about-stats">
+            <div class="stat-box"><div class="stat-num"><span data-count="120" data-suffix="+">0</span></div><div class="stat-label">Brand launches</div></div>
+            <div class="stat-box"><div class="stat-num"><span data-count="8" data-suffix="+">0</span></div><div class="stat-label">Years experience</div></div>
+            <div class="stat-box"><div class="stat-num"><span data-count="96" data-suffix="%">0</span></div><div class="stat-label">Client satisfaction</div></div>
+            <div class="stat-box"><div class="stat-num"><span data-count="14">0</span></div><div class="stat-label">Industry awards</div></div>
+          </div>
+        </div>
+        <div class="reveal">
+          <p>I'm a senior graphic designer based in Bengaluru, creating visual systems that connect brand strategy, storytelling, and digital product experiences. My work spans identity design, packaging, editorial, motion, and UI/UX concepts for lifestyle, tech, and culture-driven brands.</p>
+          <p>I blend sharp aesthetics with thoughtful direction, turning abstract ideas into memorable visuals that feel premium, clear, and human.</p>
+
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-year">2022 — Present</div>
+              <div class="tl-title">Senior Graphic Designer, Studio North</div>
+              <p>Leading identity systems, campaign visuals, and product storytelling for global clients.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2019 — 2022</div>
+              <div class="tl-title">Brand Designer, Maison &amp; Motion</div>
+              <p>Shipped packaging, poster campaigns, social content, and digital brand experiences for fashion and lifestyle brands.</p>
+            </div>
+            <div class="tl-item">
+              <div class="tl-year">2015 — 2019</div>
+              <div class="tl-title">B.F.A. Communication Design — Srishti School of Art, Design &amp; Technology</div>
+              <p>Specialized in visual communication, illustration, branding, and motion studies.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Skills</p>
+        <h2>A creative toolkit shaped by branding, digital craft, and visual storytelling.</h2>
+      </div>
+
+      <!-- shared gradient def for ring strokes -->
+      <svg width="0" height="0" style="position:absolute">
+        <defs>
+          <linearGradient id="orbitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#3b82f6"/>
+            <stop offset="55%" stop-color="#8b5cf6"/>
+            <stop offset="100%" stop-color="#06b6d4"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="skills-grid reveal-stagger">
+        <div class="skill-card">
+          <div class="skill-ring">
+            <svg viewBox="0 0 70 70"><circle class="track" cx="35" cy="35" r="31"/><circle class="fill" cx="35" cy="35" r="31" data-pct="95"/></svg>
+            <span class="skill-pct">95%</span>
+          </div>
+          <p class="skill-name">Photoshop</p><p class="skill-cat">Visual editing</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-ring">
+            <svg viewBox="0 0 70 70"><circle class="track" cx="35" cy="35" r="31"/><circle class="fill" cx="35" cy="35" r="31" data-pct="92"/></svg>
+            <span class="skill-pct">92%</span>
+          </div>
+          <p class="skill-name">Illustrator</p><p class="skill-cat">Vector / logo</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-ring">
+            <svg viewBox="0 0 70 70"><circle class="track" cx="35" cy="35" r="31"/><circle class="fill" cx="35" cy="35" r="31" data-pct="90"/></svg>
+            <span class="skill-pct">90%</span>
+          </div>
+          <p class="skill-name">Figma</p><p class="skill-cat">UI / UX</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-ring">
+            <svg viewBox="0 0 70 70"><circle class="track" cx="35" cy="35" r="31"/><circle class="fill" cx="35" cy="35" r="31" data-pct="89"/></svg>
+            <span class="skill-pct">89%</span>
+          </div>
+          <p class="skill-name">InDesign</p><p class="skill-cat">Editorial / print</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-ring">
+            <svg viewBox="0 0 70 70"><circle class="track" cx="35" cy="35" r="31"/><circle class="fill" cx="35" cy="35" r="31" data-pct="86"/></svg>
+            <span class="skill-pct">86%</span>
+          </div>
+          <p class="skill-name">After Effects</p><p class="skill-cat">Motion graphics</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-ring">
+            <svg viewBox="0 0 70 70"><circle class="track" cx="35" cy="35" r="31"/><circle class="fill" cx="35" cy="35" r="31" data-pct="82"/></svg>
+            <span class="skill-pct">82%</span>
+          </div>
+          <p class="skill-name">Blender</p><p class="skill-cat">3D visuals</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-ring">
+            <svg viewBox="0 0 70 70"><circle class="track" cx="35" cy="35" r="31"/><circle class="fill" cx="35" cy="35" r="31" data-pct="84"/></svg>
+            <span class="skill-pct">84%</span>
+          </div>
+          <p class="skill-name">Canva</p><p class="skill-cat">Social content</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-ring">
+            <svg viewBox="0 0 70 70"><circle class="track" cx="35" cy="35" r="31"/><circle class="fill" cx="35" cy="35" r="31" data-pct="88"/></svg>
+            <span class="skill-pct">88%</span>
+          </div>
+          <p class="skill-name">Brand Strategy</p><p class="skill-cat">Creative direction</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="bg-noise">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Featured Work</p>
+        <h2>Selected projects across branding, packaging, campaigns, and UI/UX.</h2>
+      </div>
+
+      <div class="filter-row reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="packaging">Packaging</button>
+        <button class="filter-btn" data-filter="uiux">UI/UX</button>
+        <button class="filter-btn" data-filter="illustration">Illustration</button>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal" data-cat="branding">
+          <div class="pc-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&q=80&fm=webp" alt="Brand identity system mockups" loading="lazy">
+            <div class="pc-overlay">
+              <a href="#" class="pc-icon-link" aria-label="View case study"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M14 5h5v5M19 5 10 14M8 5H5v14h14v-3"/></svg></a>
+              <a href="#" class="pc-icon-link" aria-label="View project"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg></a>
+            </div>
+          </div>
+          <div class="pc-body">
+            <p class="pc-cat">Brand Identity</p>
+            <h3 class="pc-title">Luna Atelier</h3>
+            <p>A refined visual language and editorial system for a high-end creative studio.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-cat="packaging">
+          <div class="pc-media">
+            <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?w=700&q=80&fm=webp" alt="Packaging design mockups" loading="lazy">
+            <div class="pc-overlay">
+              <a href="#" class="pc-icon-link" aria-label="View case study"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M14 5h5v5M19 5 10 14M8 5H5v14h14v-3"/></svg></a>
+              <a href="#" class="pc-icon-link" aria-label="View project"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg></a>
+            </div>
+          </div>
+          <div class="pc-body">
+            <p class="pc-cat">Packaging</p>
+            <h3 class="pc-title">Cinder Goods</h3>
+            <p>Limited-run packaging system with tactile finishes and a bold retail presence.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-cat="uiux">
+          <div class="pc-media">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=700&q=80&fm=webp" alt="UI/UX design interface" loading="lazy">
+            <div class="pc-overlay">
+              <a href="#" class="pc-icon-link" aria-label="View case study"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M14 5h5v5M19 5 10 14M8 5H5v14h14v-3"/></svg></a>
+              <a href="#" class="pc-icon-link" aria-label="View project"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg></a>
+            </div>
+          </div>
+          <div class="pc-body">
+            <p class="pc-cat">UI / UX</p>
+            <h3 class="pc-title">Northstar App</h3>
+            <p>A clean mobile experience and onboarding flow for a contemporary wellness brand.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-cat="branding">
+          <div class="pc-media">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&q=80&fm=webp" alt="Poster campaign visuals" loading="lazy">
+            <div class="pc-overlay">
+              <a href="#" class="pc-icon-link" aria-label="View case study"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M14 5h5v5M19 5 10 14M8 5H5v14h14v-3"/></svg></a>
+              <a href="#" class="pc-icon-link" aria-label="View project"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg></a>
+            </div>
+          </div>
+          <div class="pc-body">
+            <p class="pc-cat">Campaigns</p>
+            <h3 class="pc-title">Astra Festival</h3>
+            <p>Poster system, social launch assets, and motion-ready campaign graphics.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-cat="illustration">
+          <div class="pc-media">
+            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=700&q=80&fm=webp" alt="Illustration series" loading="lazy">
+            <div class="pc-overlay">
+              <a href="#" class="pc-icon-link" aria-label="View case study"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M14 5h5v5M19 5 10 14M8 5H5v14h14v-3"/></svg></a>
+              <a href="#" class="pc-icon-link" aria-label="View project"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg></a>
+            </div>
+          </div>
+          <div class="pc-body">
+            <p class="pc-cat">Illustration</p>
+            <h3 class="pc-title">Mosaic Stories</h3>
+            <p>Layered editorial illustrations and visual narratives for a culture magazine.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-cat="uiux">
+          <div class="pc-media">
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=700&q=80&fm=webp" alt="Digital product design mockups" loading="lazy">
+            <div class="pc-overlay">
+              <a href="#" class="pc-icon-link" aria-label="View case study"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M14 5h5v5M19 5 10 14M8 5H5v14h14v-3"/></svg></a>
+              <a href="#" class="pc-icon-link" aria-label="View project"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 5v14M5 12h14"/></svg></a>
+            </div>
+          </div>
+          <div class="pc-body">
+            <p class="pc-cat">UI / UX</p>
+            <h3 class="pc-title">Halo Commerce</h3>
+            <p>A premium e-commerce experience with clear hierarchy and expressive motion language.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Services</p>
+        <h2>Creative support for brands that want to look sharp, feel premium, and stay memorable.</h2>
+      </div>
+      <div class="services-grid reveal-stagger">
+        <div class="service-card">
+          <div class="service-num">01</div>
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13 5l-2 14"/></svg></div>
+          <h3 class="service-title">Brand Identity</h3>
+          <p>Logos, visual systems, brand stories, and design direction built for long-term recognition.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-num">02</div>
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h10"/></svg></div>
+          <h3 class="service-title">Packaging Design</h3>
+          <p>Tactile, shelf-ready packaging systems that balance beauty, structure, and storytelling.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-num">03</div>
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/></svg></div>
+          <h3 class="service-title">UI / UX Design</h3>
+          <p>Interfaces and digital flows that feel intuitive, modern, and aligned with the brand.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-num">04</div>
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+          <h3 class="service-title">Motion Graphics</h3>
+          <p>Animated campaigns, social reels, title sequences, and looping promotional visuals.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-num">05</div>
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-3-3"/></svg></div>
+          <h3 class="service-title">Social Campaigns</h3>
+          <p>Visual systems for launch moments, content calendars, and story-driven promotions.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-num">06</div>
+          <div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 17V7l8-4 8 4v10l-8 4-8-4Z"/></svg></div>
+          <h3 class="service-title">Illustration</h3>
+          <p>Editorial art, custom illustrations, and expressive visuals that add depth to any concept.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="bg-noise">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Achievements</p>
+        <h2>Recognition shaped by craft, consistency, and cultural relevance.</h2>
+      </div>
+      <div class="ach-grid reveal-stagger">
+        <div class="ach-card"><div class="ach-num"><span data-count="18">0</span></div><div class="ach-label">Featured campaigns</div></div>
+        <div class="ach-card"><div class="ach-num"><span data-count="7">0</span></div><div class="ach-label">Design awards</div></div>
+        <div class="ach-card"><div class="ach-num"><span data-count="3">0</span></div><div class="ach-label">International exhibitions</div></div>
+        <div class="ach-card"><div class="ach-num"><span data-count="8" data-suffix="+">0</span></div><div class="ach-label">Years experience</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal" style="margin-inline:auto;text-align:center">
+        <p class="eyebrow" style="justify-content:center">Testimonials</p>
+        <h2>What clients say.</h2>
+      </div>
+      <div class="testi-wrap reveal">
+        <div class="testi-slide active">
+          <p class="testi-stars">★★★★★</p>
+          <p class="testi-quote">"Aarav gave our brand a voice that feels elevated, modern, and unmistakably ours. Every detail was thoughtful and sharp."</p>
+          <div class="testi-person">
+            <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=120&q=80&fm=webp" alt="Riya Kapoor" loading="lazy">
+            <div><div class="testi-name">Riya Kapoor</div><div class="testi-role">Founder, Atelier House</div></div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <p class="testi-stars">★★★★★</p>
+          <p class="testi-quote">"The packaging system he created made our launch feel premium from the first glance. It elevated the entire product story."</p>
+          <div class="testi-person">
+            <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?w=120&q=80&fm=webp" alt="Daniel Osei" loading="lazy">
+            <div><div class="testi-name">Daniel Osei</div><div class="testi-role">Creative Lead, Cinder Goods</div></div>
+          </div>
+        </div>
+        <div class="testi-slide">
+          <p class="testi-stars">★★★★★</p>
+          <p class="testi-quote">"The visual direction was clear, elegant, and incredibly strategic. He turned a rough concept into something memorable."</p>
+          <div class="testi-person">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=120&q=80&fm=webp" alt="Maya Lindqvist" loading="lazy">
+            <div><div class="testi-name">Maya Lindqvist</div><div class="testi-role">Brand Director, Northstar</div></div>
+          </div>
+        </div>
+        <div class="testi-dots">
+          <button class="testi-dot active" aria-label="Testimonial 1"></button>
+          <button class="testi-dot" aria-label="Testimonial 2"></button>
+          <button class="testi-dot" aria-label="Testimonial 3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTS MARQUEE -->
+  <section style="padding-block:3rem">
+    <div class="container">
+      <p class="eyebrow" style="justify-content:center;display:flex">Trusted by teams at</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <img src="https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?w=160&q=70&fm=webp" alt="Client logo" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1599305445671-ac291c95aaa9?w=160&q=70&fm=webp" alt="Client logo" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1622675235896-11260b94aa01?w=160&q=70&fm=webp" alt="Client logo" loading="lazy">
+          <img src="https://images.unsplash.com/photo-1620287341056-49a2f1ab2fdc?w=160&q=70&fm=webp" alt="Client logo" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="bg-noise">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Pricing</p>
+        <h2>Flexible engagements for identity, campaigns, and launch support.</h2>
+      </div>
+      <div class="pricing-grid reveal-stagger">
+        <div class="price-card">
+          <p class="price-tag">Identity Sprint</p>
+          <p class="price-amt">$1,800<span>/project</span></p>
+          <p>A focused visual direction sprint for one launch or one brand touchpoint.</p>
+          <ul class="price-feats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Logo &amp; brand direction</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Up to 3 core assets</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Fast turnaround</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost magnetic">Get started</a>
+        </div>
+        <div class="price-card featured">
+          <p class="price-tag">Brand System</p>
+          <p class="price-amt">$4,500<span>/project</span></p>
+          <p>A complete identity and visual system for growth-stage brands and launches.</p>
+          <ul class="price-feats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Logo suite &amp; guidelines</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Campaign-ready templates</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Social + print assets</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary magnetic">Get started</a>
+        </div>
+        <div class="price-card">
+          <p class="price-tag">Retainer</p>
+          <p class="price-amt">Custom</p>
+          <p>Ongoing design partnership for campaigns, product visuals, and brand support.</p>
+          <ul class="price-feats">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Monthly creative direction</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Priority support</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M5 13l4 4L19 7"/></svg>Flexible asset production</li>
+          </ul>
+          <a href="#contact" class="btn btn-ghost magnetic">Talk to me</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section>
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Latest Writing</p>
+        <h2>Notes on branding, visual strategy, and motion.</h2>
+      </div>
+      <div class="blog-grid reveal-stagger">
+        <article class="blog-card">
+          <div class="blog-media"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80&fm=webp" alt="Designer working on a visual concept" loading="lazy"></div>
+          <div class="blog-body">
+            <p class="blog-meta">Branding · 8 min read</p>
+            <h3 class="blog-title">Building identity systems that feel timeless</h3>
+            <a href="blog.html" class="blog-link">Read article →</a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-media"><img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80&fm=webp" alt="Abstract motion design composition" loading="lazy"></div>
+          <div class="blog-body">
+            <p class="blog-meta">Motion · 6 min read</p>
+            <h3 class="blog-title">Designing motion that adds emotion, not noise</h3>
+            <a href="blog.html" class="blog-link">Read article →</a>
+          </div>
+        </article>
+        <article class="blog-card">
+          <div class="blog-media"><img src="https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?w=600&q=80&fm=webp" alt="Designer sketching interface wireframes" loading="lazy"></div>
+          <div class="blog-body">
+            <p class="blog-meta">UI/UX · 5 min read</p>
+            <h3 class="blog-title">The balance between clarity and personality in digital design</h3>
+            <a href="blog.html" class="blog-link">Read article →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-noise">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Have a project in mind? Let's talk.</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 4h16v16H4zM4 6l8 7 8-7"/></svg></div>
+            <div><strong>Email</strong><p>hello@aaravmehta.design</p></div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.3 1.8.6 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.5 2.7.6a2 2 0 0 1 1.9 2.3Z"/></svg></div>
+            <div><strong>Phone</strong><p>+91 98765 43210</p></div>
+          </div>
+          <div class="contact-info-item">
+            <div class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 21s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg></div>
+            <div><strong>Location</strong><p>Bengaluru · Remote Worldwide</p></div>
+          </div>
+          <iframe title="Map location" style="width:100%;height:220px;border:0;border-radius:18px;margin-top:1.4rem;filter:grayscale(1) invert(.9) contrast(.9);" loading="lazy" src="https://www.google.com/maps?q=Bengaluru&output=embed"></iframe>
+        </div>
+
+        <form class="contact-form reveal" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" required>
+              <span class="error-msg"></span>
+            </div>
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required>
+              <span class="error-msg"></span>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="error-msg"></span>
+          </div>
+          <button type="submit" class="btn btn-primary magnetic" style="align-self:flex-start">Send Message</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">ORBIT<span>AL</span></a>
+        <p>Senior graphic designer crafting premium brand systems and visual stories from Bengaluru.</p>
+        <div class="hero-socials" style="margin-top:1.2rem">
+          <a href="https://www.behance.net/" class="social-pill" aria-label="Behance" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M8 7.5h3.2c1.2 0 2 .2 2.6.7.5.4.8 1 .8 1.8 0 .8-.3 1.4-.9 1.8.8.3 1.3 1 1.3 2 0 1.2-.5 2-1.4 2.6-.8.5-1.9.8-3.4.8H8zM8 7.5v9M15.5 11.5H20M15.5 14.5H20"/></svg></a>
+          <a href="https://www.linkedin.com/" class="social-pill" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M6.5 9v9M6.5 6v.01M11 18v-5.5c0-1.7 1-3 2.8-3 1.7 0 2.7 1.1 2.7 3.2V18"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Brand Identity</a>
+        <a href="services.html">Packaging Design</a>
+        <a href="services.html">UI/UX Design</a>
+        <a href="services.html">Motion Graphics</a>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <a href="resume.html">Resume</a>
+        <a href="services.html">Services</a>
+        <a href="#projects">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span data-year>2026</span> Aarav Mehta. All rights reserved.</p>
+      <button class="to-top" aria-label="Back to top" style="opacity:0;transition:opacity .3s"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+    </div>
+  </div>
+</footer>
+
+<script src="js/scroll.js"></script>
+<script src="js/cursor.js"></script>
+<script src="js/particles.js"></script>
+<script src="js/typing.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
